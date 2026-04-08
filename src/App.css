@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #9ca2a7;
+}
+
+.app {
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.card {
+  width: 350px;
+  margin: auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(131, 45, 45, 0.15);
+}
+
+.product-link {
+  text-decoration: none;
+  color: #007bff;
+  font-size: 18px;
+}
+
+.product-link:hover {
+  color: #0056b3;
+}
+
+.checkout-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: green;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.checkout-btn:hover {
+  background: darkgreen;
+}
